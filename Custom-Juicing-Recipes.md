@@ -16,6 +16,7 @@ The juicer's recipe type is `bodaciousberries:juicing`.
    - `"all"`: an optional property. if this is specified, it will override ingredients 0, 1, and 2, becoming the only ingredient used in the recipe. this is useful if you are making juice from purely one type of fruit
 - `"result"`: the id of the result
 
+#### Examples
 An example recipe for grape juice:
 ```json
 {
