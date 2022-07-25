@@ -1,0 +1,21 @@
+#### Introduction
+The bodacious berries configuration file can be used to modify the rarities of each tier of berry bush. When modifying rarities, higher is more rare and lower is more common.
+Which tier a bush is in is pretty much random and depends how ix0rai feels about the bush.
+
+#### Fields
+- `common_rarity`: the rarity of common berry bushes such as strawberries and saskatoons
+- `medium_rarity`: the rarity of somewhat rare berry bushes such as raspberries and lingonberries
+- `rare_rarity`: the rarity of rare berry bushes such as chorus berries and goji berries
+- `ultra_rare_rarity`: the rarity of ultra rare berry bushes such as the rainberry bush
+
+
+#### Example Configuration
+```toml
+# rarities for berry bushes
+# higher is more rare, lower is more common
+
+common_rarity = 100
+medium_rarity = 130
+rare_rarity = 170
+ultra_rare_rarity = 200
+```
