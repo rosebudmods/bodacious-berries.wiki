@@ -1,3 +1,5 @@
+# THIS INFORMATION DOES NOT APPLY FOR 1.5.0 AND BELOW
+
 #### Introduction
 The bodacious berries configuration file can be used to modify the rarities of each tier of berry bush. When modifying rarities, higher is more rare and lower is more common.
 The configuration file is located in `[installation directory, most often .minecraft]/config/bodaciousberries.toml`.
