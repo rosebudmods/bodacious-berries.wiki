@@ -1,3 +1,5 @@
+# THIS INFORMATION DOES NOT APPLY FOR 1.5.0 AND BELOW
+
 #### Introduction
 The juicer supports custom recipes, created via datapacks. This is useful for situations such as adding support for making juice from another mod using the juicer from bodacious berries in a custom modpack. While bodacious berries supports a few mods out of the box, it can never be compatible with absolutely everything.
 
