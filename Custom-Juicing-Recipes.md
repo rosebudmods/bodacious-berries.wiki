@@ -3,7 +3,7 @@
 #### Introduction
 The juicer supports custom recipes, created via datapacks. This is useful for situations such as adding support for making juice from another mod using the juicer from bodacious berries in a custom modpack. While bodacious berries supports a few mods out of the box, it can never be compatible with absolutely everything.
 
-The juicer's recipe type is `bodaciousberries:juicing`.
+The juicer's recipe type is `bodacious_berries:juicing`.
 
 #### Parameters in a juicing recipe
 - `"ingredients"`: a list of ingredients in the recipe, as well as the receptacle
@@ -22,37 +22,37 @@ The juicer's recipe type is `bodaciousberries:juicing`.
 An example recipe for grape juice:
 ```json
 {
-  "type": "bodaciousberries:juicing",
+  "type": "bodacious_berries:juicing",
   "ingredients": {
     "0": {
-      "item": "bodaciousberries:grapes"
+      "item": "bodacious_berries:grapes"
     },
     "1": {
-      "item": "bodaciousberries:grapes"
+      "item": "bodacious_berries:grapes"
     },
     "2": {
-      "item": "bodaciousberries:grapes"
+      "item": "bodacious_berries:grapes"
     },
     "receptacle": {
       "item": "minecraft:glass_bottle"
     }
   },
-  "result": "bodaciousberries:grape_juice"
+  "result": "bodacious_berries:grape_juice"
 }
 ```
 
 An alternative to the above, using the `all` parameter to shorten the JSON:
 ```json
 {
-  "type": "bodaciousberries:juicing",
+  "type": "bodacious_berries:juicing",
   "ingredients": {
     "all": {
-      "item": "bodaciousberries:grapes"
+      "item": "bodacious_berries:grapes"
     },
     "receptacle": {
       "item": "minecraft:glass_bottle"
     }
   },
-  "result": "bodaciousberries:grape_juice"
+  "result": "bodacious_berries:grape_juice"
 }
 ```
