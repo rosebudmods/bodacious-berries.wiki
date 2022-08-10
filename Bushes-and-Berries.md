@@ -8,7 +8,7 @@
 | Chorus Berries| 2             | 2.5             | 4             | `false`        | `false` | `cross` & `coral_fan` | `chorus_berries`  | `chorus_berry_bush` |
 | Rainberries  | Inedible             | Inedible             | 4             | `false`        | `false` | `cross` | `rainberries`  | `rainberry_bush` |
 | Lingonberries  | 2             | 0.5             | 4             | `false`        | `false` | `coral_fan` | `lingonberries`  | `lingonberry_bush` |
-| Grapes  | 2             | 1             | 3             | `false`        | `false` | `n/a` | `grapes`  | `grapevine` |
+| Grapes  | 2             | 1             | 3             | `false`        | `false` | `berry_vine` | `grapes`  | `grapevine` |
 | Goji Berries  | 1             | 2.5             | 2 & 3             | `true`        | `false` | `bodacious_berry_bush` | `goji_berries`  | `goji_berry_bush` |
 | Gooseberries  | 2             | 0.5             | 4             | `false`        | `true` | `bodacious_berry_bush` | `gooseberries`  | `gooseberry_bush` |
 | Cloudberries  | 2             | 1             | 3             | `false`        | `false` | `cross` | `cloudberries`  | `cloudberry_bush` |
