@@ -1,3 +1,4 @@
+# (the majority of) THIS INFORMATION DOES NOT APPLY FOR 1.5.0 AND BELOW
 
 | Name          | Hunger        | Saturation    | Stages        | Double        | Spiky         | Model Type    | ID            | Bush ID       | 
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |------------- | ------------- | ------------- |
