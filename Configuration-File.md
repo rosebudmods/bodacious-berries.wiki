@@ -19,4 +19,5 @@ The configuration file is located in `[installation directory, most often .minec
 common_rarity = 150
 medium_rarity = 250
 rare_rarity = 325
-ultra_rare_rarity = 400```
+ultra_rare_rarity = 400
+```
