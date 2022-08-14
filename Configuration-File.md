@@ -13,11 +13,10 @@ The configuration file is located in `[installation directory, most often .minec
 
 #### Example Configuration
 ```toml
-# rarities for berry bushes
-# higher is more rare, lower is more common
+# bodacious berries configuration file - higher is more rare, lower is more common
+# values only apply on game restart
 
-common_rarity = 100
-medium_rarity = 130
-rare_rarity = 170
-ultra_rare_rarity = 200
-```
+common_rarity = 150
+medium_rarity = 250
+rare_rarity = 325
+ultra_rare_rarity = 400```
