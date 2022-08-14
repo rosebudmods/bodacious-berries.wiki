@@ -9,6 +9,6 @@
 | Rainberries  | Inedible             | Inedible             | 4             | `false`        | `false` | `cross` | `rainberries`  | `rainberry_bush` |
 | Lingonberries  | 2             | 0.5             | 4             | `false`        | `false` | `berry_fan` | `lingonberries`  | `lingonberry_bush` |
 | Grapes  | 2             | 1             | 3             | `false`        | `false` | `berry_vine` | `grapes`  | `grapevine` |
-| Goji Berries  | 1             | 2.5             | 2 & 3             | `true`        | `false` | `bodacious_berry_bush` | `goji_berries`  | `goji_berry_bush` |
+| Goji Berries  | 1             | 2.5             | 2 & 3             | `true`        | `false` | `bodacious_berry_bush` | `goji_berries`  | `goji_berry_bush` & `double_goji_berry_bush` |
 | Gooseberries  | 2             | 0.5             | 4             | `false`        | `true` | `bodacious_berry_bush` | `gooseberries`  | `gooseberry_bush` |
 | Cloudberries  | 2             | 1             | 3             | `false`        | `false` | `cross` | `cloudberries`  | `cloudberry_bush` |
