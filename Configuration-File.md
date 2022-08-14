@@ -8,7 +8,7 @@ The configuration file is located in `[installation directory, most often .minec
 - `rare_rarity`: the rarity of rare berry bushes such as chorus berries and goji berries
 - `ultra_rare_rarity`: the rarity of ultra rare berry bushes such as the rainberry bush
 
-##### Notes
+#### Notes
 - Currently, all changed values will only apply after the game is restarted.
 
 #### Example Configuration
